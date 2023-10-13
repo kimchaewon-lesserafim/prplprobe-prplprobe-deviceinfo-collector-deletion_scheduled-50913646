@@ -5,10 +5,7 @@
 ulimit -c ${ULIMIT_CONFIGURATION:-0}
 
 start() {
-    # sleep workaround to let the agent start and handle the device-info correctly
-    sleep 3
-    /usr/lib/prplprobe/collectors/prplprobe-deviceinfo-collector &
-    sleep 7
+    /usr/lib/prplprobe/collectors/prplprobe-deviceinfo-collector
 }
 
 stop() {

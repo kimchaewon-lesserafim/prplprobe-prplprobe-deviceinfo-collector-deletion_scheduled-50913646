@@ -158,7 +158,7 @@ EventList *getDeviceInfoEventList() {
 /* Init */
 
 void deviceinfo_init() {
-    auto client = init_grpc_client();
+    auto client = init_grpc_client(false);
 
     ProbeAmxClientModule info(&client, &getDeviceInfoEventList, 3600, true);
 
@@ -168,7 +168,7 @@ void deviceinfo_init() {
 int deviceinfo() {
     RestoreConfiguration(deviceinfo_configuration, DEFAULT_FILE, PERSIST_FILE);
     InitSahTrace(deviceinfo_configuration.sahtrace_config());
-    init_amx("deviceinfo-module");
+    init_amx("deviceinfo-module", {"DeviceInfo."});
     deviceinfo_init();
 
     /* Cleanup */
