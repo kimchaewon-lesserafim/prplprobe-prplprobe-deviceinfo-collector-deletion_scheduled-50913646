@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## Release v0.0.12 - 2023-10-17(07:14:54 +0000)
+
+### Other
+
+- - [Prpl] Compile containers with ??? version of LCM SDK for Network X
+
 ## Release v0.0.11 - 2023-10-06(11:35:21 +0000)
 
 ### Other
