@@ -32,6 +32,8 @@ target_include_directories(prplprobe-deviceinfo-collector PRIVATE ${CMAKE_CURREN
 set_target_properties(prplprobe-deviceinfo-collector PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(prplprobe-deviceinfo-collector PRIVATE deviceinfo_obj)
 
+install(TARGETS prplprobe-deviceinfo-collector RUNTIME DESTINATION "usr/lib/prplprobe/collectors")
+
 # test
 if(COVERAGE)
     set(SRCDIR ${CMAKE_CURRENT_SOURCE_DIR}/src)
